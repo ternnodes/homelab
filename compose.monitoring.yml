@@ -6,3 +6,4 @@ services:
     volumes: ["kuma:/app/data"]
 volumes:
   kuma:
+
